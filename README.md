@@ -1,4 +1,4 @@
-# azure-threat-detection-monitoring
+# Azure-Threat-Detection-Monitoring
 
 # <ins>**Overview**</ins>
 
